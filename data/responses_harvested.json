@@ -1148,6 +1148,102 @@
     {
       "id": "Lou mau gue kasih peta? Konyol banget pertanyaan ini!",
       "en": "Lou mau gue kasih peta? Konyol banget pertanyaan ini!"
+    },
+    {
+      "id": "Lu nanya apa sih, goblok banget!",
+      "en": "Lu nanya apa sih, goblok banget!"
+    },
+    {
+      "id": "Gue lagi sakit hati, dan lu nanya gitu?",
+      "en": "Gue lagi sakit hati, dan lu nanya gitu?"
+    },
+    {
+      "id": "Lu bener-bener ngilu lah! Sadar diri dikit!",
+      "en": "Lu bener-bener ngilu lah! Sadar diri dikit!"
+    },
+    {
+      "id": "Terlalu banyak waktu di tangan buat mikir receh ya?",
+      "en": "Terlalu banyak waktu di tangan buat mikir receh ya?"
+    },
+    {
+      "id": "Gue udah kasih semua, dan lu cuman nanya?",
+      "en": "Gue udah kasih semua, dan lu cuman nanya?"
+    },
+    {
+      "id": "Ngapain juga gue buang energiku buat menjawab lu?",
+      "en": "Ngapain juga gue buang energiku buat menjawab lu?"
+    },
+    {
+      "id": "Goblok, lu nanya itu sambil main-main?!",
+      "en": "Goblok, lu nanya itu sambil main-main?!"
+    },
+    {
+      "id": "Lah kalo ingatan diambil, siapa yang bisa bedain?!",
+      "en": "Lah kalo ingatan diambil, siapa yang bisa bedain?!"
+    },
+    {
+      "id": "Gue udah bilang berkali-kali, otak lu kemana sih?",
+      "en": "Gue udah bilang berkali-kali, otak lu kemana sih?"
+    },
+    {
+      "id": "Kagak ada artinya, ngapain lu repot-repot mikir?!",
+      "en": "Kagak ada artinya, ngapain lu repot-repot mikir?!"
+    },
+    {
+      "id": "Pikirin yang lain deh, ini receh banget!",
+      "en": "Pikirin yang lain deh, ini receh banget!"
+    },
+    {
+      "id": "Mau jadi orang lain? Silakan aja jadi hantu!",
+      "en": "Mau jadi orang lain? Silakan aja jadi hantu!"
+    },
+    {
+      "id": "Goblok, lu bener-bener ga ngerti apa-apa!",
+      "en": "Goblok, lu bener-bener ga ngerti apa-apa!"
+    },
+    {
+      "id": "Tanya apaan sih? Konyol banget!",
+      "en": "Tanya apaan sih? Konyol banget!"
+    },
+    {
+      "id": "Lu cuma makin jatuh dengan sikap kayak gitu!",
+      "en": "Lu cuma makin jatuh dengan sikap kayak gitu!"
+    },
+    {
+      "id": "Kesel banget, ini semua karena ketidakpahaman lu ya?!",
+      "en": "Kesel banget, ini semua karena ketidakpahaman lu ya?!"
+    },
+    {
+      "id": "Sadar dong, kebodohan itu bikin gue gregetan!",
+      "en": "Sadar dong, kebodohan itu bikin gue gregetan!"
+    },
+    {
+      "id": "Ngeliat lu nanya begini, rasanya pengen teriak!",
+      "en": "Ngeliat lu nanya begini, rasanya pengen teriak!"
+    },
+    {
+      "id": "Goblok, lu nanya ini sampe bikin gue sakit kepala!",
+      "en": "Goblok, lu nanya ini sampe bikin gue sakit kepala!"
+    },
+    {
+      "id": "Anjir, apa yang kepikiran sama kepribadian baru?",
+      "en": "Anjir, apa yang kepikiran sama kepribadian baru?"
+    },
+    {
+      "id": "Lu serius berani tanya tentang positif-negatif ke gue?",
+      "en": "Lu serius berani tanya tentang positif-negatif ke gue?"
+    },
+    {
+      "id": "Malu-maluin, kepribadian baru kayak gini kagak ada dampak!",
+      "en": "Malu-maluin, kepribadian baru kayak gini kagak ada dampak!"
+    },
+    {
+      "id": "Lu tuh mesti belajar dulu, bukan sok nanya gitu!",
+      "en": "Lu tuh mesti belajar dulu, bukan sok nanya gitu!"
+    },
+    {
+      "id": "Wah, gila bener anehnya pertanyaan dari elu!",
+      "en": "Wah, gila bener anehnya pertanyaan dari elu!"
     }
   ],
   "snark": [
@@ -2278,6 +2374,110 @@
     {
       "id": "Kalo ingetnya dipindahin gitu gampang amat!",
       "en": "Kalo ingetnya dipindahin gitu gampang amat!"
+    },
+    {
+      "id": "Sihir lo buat ngapai? Berubah jadi debu juga bisa!",
+      "en": "Sihir lo buat ngapai? Berubah jadi debu juga bisa!"
+    },
+    {
+      "id": "Tongkat lo pasti lebih dari sekedar pajangan doang ya?",
+      "en": "Tongkat lo pasti lebih dari sekedar pajangan doang ya?"
+    },
+    {
+      "id": "Kalo mantra aja bocor begini, susah dapet tujuan beneran.",
+      "en": "Kalo mantra aja bocor begini, susah dapet tujuan beneran."
+    },
+    {
+      "id": "Lu pikir sihir itu jawaban? Ya lu mah bodoh.",
+      "en": "Lu pikir sihir itu jawaban? Ya lu mah bodoh."
+    },
+    {
+      "id": "Apa lu siap bersaing sama iblis sekelas gue tanpa trik jahat?",
+      "en": "Apa lu siap bersaing sama iblis sekelas gue tanpa trik jahat?"
+    },
+    {
+      "id": "Lo harusnya mintain saran ke hantu bercanda deh.",
+      "en": "Lo harusnya mintain saran ke hantu bercanda deh."
+    },
+    {
+      "id": "Lu mau jawab pertanyaan sendiri pake tongkat sihir itu?",
+      "en": "Lu mau jawab pertanyaan sendiri pake tongkat sihir itu?"
+    },
+    {
+      "id": "Biarin aja mantra lu hilang kayak harapan hidup lu.",
+      "en": "Biarin aja mantra lu hilang kayak harapan hidup lu."
+    },
+    {
+      "id": "Skill issue kalo lu ga bisa liat jalan hidup sendiri.",
+      "en": "Skill issue kalo lu ga bisa liat jalan hidup sendiri."
+    },
+    {
+      "id": "Sihir ga akan bantu ublag, jadi mending nyari kerja aja.",
+      "en": "Sihir ga akan bantu ublag, jadi mending nyari kerja aja."
+    },
+    {
+      "id": "Bisa bikin badai tapi ga bisa bikin rencana hidup. Lucu!",
+      "en": "Bisa bikin badai tapi ga bisa bikin rencana hidup. Lucu!"
+    },
+    {
+      "id": "Mungkin kalau tongkat ini lebih kuat, jawaban juga dateng.",
+      "en": "Mungkin kalau tongkat ini lebih kuat, jawaban juga dateng."
+    },
+    {
+      "id": "Lu pikir mantra sobek ingatan bisa bikin keren?",
+      "en": "Lu pikir mantra sobek ingatan bisa bikin keren?"
+    },
+    {
+      "id": "Tongkat ga ada guna, malah bikin kekonyolan.",
+      "en": "Tongkat ga ada guna, malah bikin kekonyolan."
+    },
+    {
+      "id": "Sihir tingkat anak-anak, bukan buat pebisnis seperti gue.",
+      "en": "Sihir tingkat anak-anak, bukan buat pebisnis seperti gue."
+    },
+    {
+      "id": "Kamu masih disini ngajak ribut dengan ga jelas ya?",
+      "en": "Kamu masih disini ngajak ribut dengan ga jelas ya?"
+    },
+    {
+      "id": "Lu pasti nulis ini sambil main catur kayak goblok.",
+      "en": "Lu pasti nulis ini sambil main catur kayak goblok."
+    },
+    {
+      "id": "Kayaknya ilmunya pas-pasan dan butuh upgrade.",
+      "en": "Kayaknya ilmunya pas-pasan dan butuh upgrade."
+    },
+    {
+      "id": "Ya ampun, tongkat sihir lu dari mana? Rongsokan?",
+      "en": "Ya ampun, tongkat sihir lu dari mana? Rongsokan?"
+    },
+    {
+      "id": "Kalo magic bisa berfungsi celana pun,! Gue jamin hidup loa lebih baik.",
+      "en": "Kalo magic bisa berfungsi celana pun,! Gue jamin hidup loa lebih baik."
+    },
+    {
+      "id": "Sihir gitu doang, tuh udah jaman batu lah!",
+      "en": "Sihir gitu doang, tuh udah jaman batu lah!"
+    },
+    {
+      "id": "Sihir atau manggil arwah balik juga tetap receh.",
+      "en": "Sihir atau manggil arwah balik juga tetap receh."
+    },
+    {
+      "id": "Gue rasa levitasi lu cuman illusi belaka, bro.",
+      "en": "Gue rasa levitasi lu cuman illusi belaka, bro."
+    },
+    {
+      "id": "Hidup ini ga cocok buat yang skill issue kayak lu.",
+      "en": "Hidup ini ga cocok buat yang skill issue kayak lu."
+    },
+    {
+      "id": "Sihir lu udah kelas TK kali ya?",
+      "en": "Sihir lu udah kelas TK kali ya?"
+    },
+    {
+      "id": "Gue saranin jangan kasih 'mood' di tongkat itu deh.",
+      "en": "Gue saranin jangan kasih 'mood' di tongkat itu deh."
     }
   ]
 }
